@@ -1,0 +1,7 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    { "name": "env_name", "note": "Environment label", "type": "String", "value": "DEV" },
+    { "name": "source_path", "note": "Source folder", "type": "String", "value": "Files/dev/input" }
+  ]
+}

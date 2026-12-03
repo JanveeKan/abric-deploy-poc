@@ -1,0 +1,7 @@
+{
+  "name": "TEST",
+  "variableOverrides": [
+    { "name": "env_name", "value": "TEST" },
+    { "name": "source_path", "value": "Files/test/input" }
+  ]
+}
