@@ -2,7 +2,13 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
   "name": "TEST",
   "variableOverrides": [
-    { "name": "env_name", "value": "TEST" },
-    { "name": "source_path", "value": "Files/test/input" }
+    {
+      "name": "env_name",
+      "value": "TEST"
+    },
+    {
+      "name": "source_path",
+      "value": "Files/test/input"
+    }
   ]
 }

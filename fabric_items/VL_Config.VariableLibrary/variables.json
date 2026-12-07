@@ -1,7 +1,29 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
   "variables": [
-    { "name": "env_name", "note": "Environment label", "type": "String", "value": "DEV" },
-    { "name": "source_path", "note": "Source folder", "type": "String", "value": "Files/dev/input" }
+    {
+      "name": "env_name",
+      "note": "Environment label",
+      "type": "String",
+      "value": "DEV"
+    },
+    {
+      "name": "source_path",
+      "note": "Source folder",
+      "type": "String",
+      "value": "Files/dev/input"
+    },
+    {
+      "name": "sql_server",
+      "note": "",
+      "type": "String",
+      "value": "7xiyx2ruvtrevnbbnt5c7t7sim-5ka53q52mbsejhbfpva5tugmsq.database.fabric.microsoft.com"
+    },
+    {
+      "name": "sql_database",
+      "note": "",
+      "type": "String",
+      "value": "sales_dev-3069bed4-b4ea-4834-9658-f624672e69bf"
+    }
   ]
 }

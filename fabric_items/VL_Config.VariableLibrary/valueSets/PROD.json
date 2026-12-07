@@ -2,7 +2,21 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
   "name": "PROD",
   "variableOverrides": [
-    { "name": "env_name", "value": "PROD" },
-    { "name": "source_path", "value": "Files/prod/input" }
+    {
+      "name": "env_name",
+      "value": "PROD"
+    },
+    {
+      "name": "source_path",
+      "value": "Files/prod/input"
+    },
+    {
+      "name": "sql_server",
+      "value": "7xiyx2ruvtrevnbbnt5c7t7sim-5ka53q52mbsejhbfpva5tugmsq.database.fabric.microsoft.com"
+    },
+    {
+      "name": "sql_database",
+      "value": "sales_prod-ccb2eac0-5197-47a6-bb80-fe22fc7ca1c1"
+    }
   ]
 }
