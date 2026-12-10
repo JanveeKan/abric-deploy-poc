@@ -17,6 +17,10 @@
     {
       "name": "sql_database",
       "value": "sales_prod-ccb2eac0-5197-47a6-bb80-fe22fc7ca1c1"
+    },
+    {
+      "name": "sql_database_id",
+      "value": "ccb2eac0-5197-47a6-bb80-fe22fc7ca1c1"
     }
   ]
 }

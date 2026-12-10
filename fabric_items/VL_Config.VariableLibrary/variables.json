@@ -24,6 +24,18 @@
       "note": "",
       "type": "String",
       "value": "sales_dev-3069bed4-b4ea-4834-9658-f624672e69bf"
+    },
+    {
+      "name": "sql_database_id",
+      "note": "",
+      "type": "String",
+      "value": "3069bed4-b4ea-4834-9658-f624672e69bf"
+    },
+    {
+      "name": "sql_workspace_id",
+      "note": "",
+      "type": "String",
+      "value": "c3dd81ea-60ba-4464-9c25-7d41d9d0cc94"
     }
   ]
 }

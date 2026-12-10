@@ -9,6 +9,10 @@
     {
       "name": "source_path",
       "value": "Files/test/input"
+    },
+    {
+      "name": "sql_database_id",
+      "value": "3069bed4-b4ea-4834-9658-f624672e69bf"
     }
   ]
 }
