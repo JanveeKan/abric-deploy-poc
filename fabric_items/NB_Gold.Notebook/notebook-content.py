@@ -67,3 +67,32 @@ write(sales.groupBy("Category").agg(
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
+# CELL ********************
+
+# Star schema tables for the semantic model
+write(customers.select("CustomerID", "CustomerName", "Email", "Country", "CreatedDate"),
+      GOLD, "dim_customer")
+
+write(products.select("ProductID", "ProductName", "Category", "UnitPrice"),
+      GOLD, "dim_product")
+
+fact_sales = (items.select("OrderItemID", "OrderID", "ProductID", "Quantity", "UnitPrice", "LineTotal")
+    .join(orders.select("OrderID", "CustomerID", "OrderDate", "Status"), "OrderID"))
+write(fact_sales, GOLD, "fact_sales")
+
+rng = orders.agg(F.min("OrderDate").alias("mn"), F.max("OrderDate").alias("mx")).collect()[0]
+dim_date = (spark.sql(f"SELECT explode(sequence(to_date('{rng.mn}'), to_date('{rng.mx}'), interval 1 day)) AS Date")
+    .withColumn("Year", F.year("Date"))
+    .withColumn("Quarter", F.quarter("Date"))
+    .withColumn("MonthNumber", F.month("Date"))
+    .withColumn("MonthName", F.date_format("Date", "MMMM"))
+    .withColumn("DayName", F.date_format("Date", "EEEE")))
+write(dim_date, GOLD, "dim_date")
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
